@@ -1,0 +1,44 @@
+{
+  "history": {
+    "revenue": 2145.299,
+    "cash": 8.313,
+    "funded_debt": 222.122,
+    "receivables": 279.256,
+    "inventory": 547.572,
+    "payables": 351.442,
+    "adj_ebitda": 176.7,
+    "lease_principal": 44.1,
+    "lease_interest": 10.801,
+    "shares": 22.239538,
+    "share_price": 26.31
+  },
+  "assumptions": {
+    "growth": 0.03,
+    "margin": 0.06,
+    "dep": 0.0103,
+    "amort": 0.00295,
+    "capex": 0.014,
+    "nwc": 0.22,
+    "tax": 0.265,
+    "funded_interest": 0.065,
+    "risk_free": 0.035,
+    "erp": 0.055,
+    "beta": 1.2,
+    "debt_weight": 0.3,
+    "terminal_growth": 0.02,
+    "guardrail": 2
+  },
+  "target": {
+    "revenue": 100,
+    "ebitda": 10,
+    "da": 2,
+    "multiple": 6,
+    "net_debt": 0,
+    "debt_fraction": 0.6,
+    "interest": 0.07,
+    "synergies": 3,
+    "realization": 0.5,
+    "fees": 2,
+    "ppa_amort": 1
+  }
+}
